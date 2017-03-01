@@ -1,4 +1,4 @@
-**[Proxima Home](WebHome)** <br/>
+**[Proxima Home](Home)** <br/>
 **[Gallery](Gallery)** <br/>
 **[Installation](Installation)** <br/>
 **[Documentation](Documentation)** <br/>
