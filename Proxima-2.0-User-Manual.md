@@ -7,11 +7,11 @@ Proxima supports editing on the presentation level (textual) as well as on the d
 
 Currently, Proxima supports two different selection methods for these two forms of editing: the document focus, which denotes a proper subtree of the document, and the presentation focus, which is a position or selection in the presentation of the document. The presentation focus will be denoted by the more familiar terms cursor and selection in the remainder of this manual.
 
-Textual parts of the presentation can be edited similar to ordinary text editors. The cursor can be moved with the arrow keys, and pressing shift together with the arrow keys extends the selection. Ctrl-f and Ctrl-g can be used for searching and finding the next occurrence, and Ctrl-z and Ctrl-y for undo and redo. For a complete list of keyboard bindings, see [Keyboard bindings](#KeyboardBindings).
+Textual parts of the presentation can be edited similar to ordinary text editors. The cursor can be moved with the arrow keys, and pressing shift together with the arrow keys extends the selection. Ctrl-f and Ctrl-g can be used for searching and finding the next occurrence, and Ctrl-z and Ctrl-y for undo and redo. For a complete list of keyboard bindings, see [Keyboard bindings](#Keyboard-bindings).
 
 After editing the presentation, it needs to be parsed by pressing `F1`. A future version of Proxima will automatically parse the document on cursor movement, as well as after a certain period of inactivity.
 
-----+++ Graph editing
+### Graph editing
 
 A node or edge can be selected by clicking on it, except in textual parts of a node, such as a label, in which case clicking sets the cursor position in the text. A selected node or edge may be deleted by pressing the delete key or using the context menu. New nodes can be created by shift clicking on the background area of the graph. A shift click on a node creates an edge between the currently selected node and the clicked node. Nodes can be moved around by drag and drop.
 
@@ -27,17 +27,15 @@ A status light shows the current session type and whether the view is up to date
 
 |                                           |                                 Up to date                                 |                              Waiting for update                             |
 |:------------------------------------------|:--------------------------------------------------------------------------:|:---------------------------------------------------------------------------:|
-| Primary editing session (editable)        | <img src="https://github.com/Oblosys/proxima/tree/master/wiki-attachments/Proxima-2.0-User-Manual/statusGreen.jpg" width='16' height='16' /> |  <img src="https://github.com/Oblosys/proxima/tree/master/wiki-attachments/Proxima-2.0-User-Manual/statusBlue.jpg" width='16' height='16' />  |
-| Secondary editing session (only viewable) |  <img src="https://github.com/Oblosys/proxima/tree/master/wiki-attachments/Proxima-2.0-User-Manual/statusRed.jpg" width='16' height='16' />  | <img src="https://github.com/Oblosys/proxima/tree/master/wiki-attachments/Proxima-2.0-User-Manual/statusOrange.jpg" width='16' height='16' /> |
-| Inactive editing session                  |  <img src="https://github.com/Oblosys/proxima/tree/master/wiki-attachments/Proxima-2.0-User-Manual/statusGrey.jpg" width='16' height='16' /> |  <img src="https://github.com/Oblosys/proxima/tree/master/wiki-attachments/Proxima-2.0-User-Manual/statusWhite.jpg" width='16' height='16' /> |
+| Primary editing session (editable)        | <img src="https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Proxima-2.0-User-Manual/statusGreen.jpg" width='16' height='16' /> |  <img src="https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Proxima-2.0-User-Manual/statusBlue.jpg" width='16' height='16' />  |
+| Secondary editing session (only viewable) |  <img src="https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Proxima-2.0-User-Manual/statusRed.jpg" width='16' height='16' />  | <img src="https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Proxima-2.0-User-Manual/statusOrange.jpg" width='16' height='16' /> |
+| Inactive editing session                  |  <img src="https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Proxima-2.0-User-Manual/statusGrey.jpg" width='16' height='16' /> |  <img src="https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Proxima-2.0-User-Manual/statusWhite.jpg" width='16' height='16' /> |
 
 <br/>
 
 ### Uploading and downloading the document
 
 The two buttons at the bottom of the editor can be used for uploading and downloading documents to and from the server. When the download button is pressed, an XML representation of the document tree is sent to the browser. Depending on the type of browser, the received file is stored in a download folder, or the user is prompted to specify the destination folder. Pressing the upload button creates a dialog in which an XML file can be selected. After selection, the upload button in the document must be pressed to upload the file to the server. Note that most browsers do not allow textual editing of the selected file path.
-
-\#KeyboardBindings
 
 ### Keyboard bindings
 
