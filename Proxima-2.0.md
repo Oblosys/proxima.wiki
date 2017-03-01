@@ -17,8 +17,6 @@ In order to instantiate an editor, the editor designer needs to declare a docume
 
 The underlying Proxima architecture was developed by Martijn Schrage at Utrecht University, as part of his PhD project (thesis available at [Publications](Publications)). The web-based functionality was made possible by a grant from NLnet foundation.
 
-Proxima 2.0 is an open-source project, maintained by Martijn Schrage of [Oblomov Systems](http://www.oblomov.com). We are looking for people that can help with the development. Check out [Contribute](Contribute) to find out how you can get involved with the project.
-
 ### Screenshots
 
 Below are some screenshots of editors created with Proxima 2.0. Click on the screenshot to see a larger version. A description of these editors together with the actual editors that can be tested is found in the [Gallery](Gallery).
