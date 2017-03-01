@@ -3,8 +3,6 @@ Proxima 2.0 demo editors
 
 Six experimental Proxima 2.0 editors can be tested. Two of these were developed for the original standalone Proxima (but work just as well on the web-based Proxima 2.0), and the other four are simple editors that highlight certain aspects of Proxima 2.0.
 
-**NOTE:** When scrolling in the editor, use the scroll bars rather than the scroll wheel on your mouse. Because of the impossibility to distinguish user scroll events from system generated scroll events in JavaScript, a special mouse handler is necessary to detect scrolling, which cannot handle scroll wheels yet.
-
 Click on the screenshots to start the actual editors in your browser!
 
 ### Dazzle documentation editor
