@@ -8,7 +8,7 @@
    * Proxima 2.0
    * Lightweight client catches all gestures sent to server
    * server computes updates and sends incremental HTML back to client
-   * Fast enough, even with latency and low badwidth: Incremental updates. Most edit operations only small change in presentation. Also predictive rendering: client computes a temporary update until final update from server.
+   * Fast enough, even with latency and low bandwidth: Incremental updates. Most edit operations only small change in presentation. Also predictive rendering: client computes a temporary update until final update from server.
    * Resulting clients Also works on small devices such as iPhones. Example usage. -->
 
 Proxima 2.0 is an open-source web-based generic editor that can be used to create WYSIWYG editors on web-pages, without requiring editing users to install any software. Except for a small JavaScript client, the system has been written entirely in the functional language Haskell.
@@ -24,24 +24,24 @@ Below are some screenshots of editors created with Proxima 2.0. Click on the scr
 <table style="width: 100%">
 <tr>
 <td>
-     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotDazzle.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotDazzle.png" alt="ScreenshotDazzle.png" style="width: 250px" border="0" /></a><br/>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotDazzle.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotDazzle.png" alt="ScreenshotDazzle.png" style="width: 250px" border="0" /></a><br/>
 <center>Dazzle documentation editor</center>
 </td><td>
-     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotHelium.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotHelium.png" alt="ScreenshotHelium.png" style="width: 250px" border="0"  /></a>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotHelium.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotHelium.png" alt="ScreenshotHelium.png" style="width: 250px" border="0"  /></a>
 <center>Helium source editor</center>
 </td><td>
-     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotDeclarationForm.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotDeclarationForm.png" alt="ScreenshotDeclarationForm.png" style="width: 250px" border="0" /></a>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotDeclarationForm.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotDeclarationForm.png" alt="ScreenshotDeclarationForm.png" style="width: 250px" border="0" /></a>
 <center>Travel declaration form</center>
 </td>
 </tr><tr><td><br/></td></tr><tr>
 <td>
-     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotTaskList.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotTaskList.png" alt="ScreenshotTaskList.png" style="width: 250px" border="0" /></a>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotTaskList.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotTaskList.png" alt="ScreenshotTaskList.png" style="width: 250px" border="0" /></a>
 <center>Task list</center>
 </td><td>
-     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotSudoku.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotSudoku.png" alt="ScreenshotSudoku.png" style="width: 250px" border="0" /></a>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotSudoku.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotSudoku.png" alt="ScreenshotSudoku.png" style="width: 250px" border="0" /></a>
 <center>Sudoku solver</center>
 </td><td>
-     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotStyledText.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotStyledText.png" alt="ScreenshotStyledText.png" style="width: 250px" border="0" /></a>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotStyledText.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotStyledText.png" alt="ScreenshotStyledText.png" style="width: 250px" border="0" /></a>
 <center>Styled text editing</center>
 </td>
 </tr>
