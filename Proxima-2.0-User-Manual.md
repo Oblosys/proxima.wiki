@@ -7,7 +7,7 @@ Proxima supports editing on the presentation level (textual) as well as on the d
 
 Currently, Proxima supports two different selection methods for these two forms of editing: the document focus, which denotes a proper subtree of the document, and the presentation focus, which is a position or selection in the presentation of the document. The presentation focus will be denoted by the more familiar terms cursor and selection in the remainder of this manual.
 
-Textual parts of the presentation can be edited similar to ordinary text editors. The cursor can be moved with the arrow keys, and pressing shift together with the arrow keys extends the selection. Ctrl-f and Ctrl-g can be used for searching and finding the next occurrence, and Ctrl-z and Ctrl-y for undo and redo. For a complete list of keyboard bindings, see [Keyboard bindings](#Keyboard-bindings).
+Textual parts of the presentation can be edited similar to ordinary text editors. The cursor can be moved with the arrow keys, and pressing shift together with the arrow keys extends the selection. Ctrl-f and Ctrl-g can be used for searching and finding the next occurrence, and Ctrl-z and Ctrl-y for undo and redo. Below is a complete list [keyboard bindings](#keyboard-bindings).
 
 After editing the presentation, it needs to be parsed by pressing `F1`. A future version of Proxima will automatically parse the document on cursor movement, as well as after a certain period of inactivity.
 
