@@ -1,6 +1,3 @@
-Proxima 2.0
------------
-
 <!--
    * based on stand-alone Proxima system 
    *  view/ideology behind Proxima
