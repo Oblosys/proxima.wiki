@@ -23,10 +23,30 @@ Proxima 2.0 is an open-source project, maintained by Martijn Schrage of [Oblomov
 
 Below are some screenshots of editors created with Proxima 2.0. Click on the screenshot to see a larger version. A description of these editors together with the actual editors that can be tested is found in the [Gallery](Gallery).
 
-<br/></br><br/> <table style="width: 100%"> <tr> <td> <a href="%ATTACHURLPATH%/ScreenshotDazzle.png"><img src="%ATTACHURLPATH%/ScreenshotDazzle.png" alt="ScreenshotDazzle.png" style="width: 250px" border="0" /></a><br/> <center>Dazzle documentation editor</center> </td><td> <a href="%ATTACHURLPATH%/ScreenshotHelium.png"><img src="%ATTACHURLPATH%/ScreenshotHelium.png" alt="ScreenshotHelium.png" style="width: 250px" border="0" /></a> <center>Helium source editor</center> </td><td> <a href="%ATTACHURLPATH%/ScreenshotDeclarationForm.png"><img src="%ATTACHURLPATH%/ScreenshotDeclarationForm.png" alt="ScreenshotDeclarationForm.png" style="width: 250px" border="0" /></a> <center>Travel declaration form</center> </td> </tr><tr><td><br/></td></tr><tr> <td> <a href="%ATTACHURLPATH%/ScreenshotTaskList.png"><img src="%ATTACHURLPATH%/ScreenshotTaskList.png" alt="ScreenshotTaskList.png" style="width: 250px" border="0" /></a> <center>Task list</center> </td><td> <a href="%ATTACHURLPATH%/ScreenshotSudoku.png"><img src="%ATTACHURLPATH%/ScreenshotSudoku.png" alt="ScreenshotSudoku.png" style="width: 250px" border="0" /></a> <center>Sudoku solver</center> </td><td> <a href="%ATTACHURLPATH%/ScreenshotStyledText.png"><img src="%ATTACHURLPATH%/ScreenshotStyledText.png" alt="ScreenshotStyledText.png" style="width: 250px" border="0" /></a> <center>Styled text editing</center> </td> </tr> </table>
-
-<script type="text/javascript"> sc\_project=3714133; sc\_invisible=1; sc\_partition=44; sc\_security="349a001a"; </script>
-
-<script type="text/javascript" src="<http://www.statcounter.com/counter/counter_xhtml.js>"></script><noscript><div class="statcounter"><a href="<http://www.statcounter.com/>" target="\_blank"><img class="statcounter" src="<http://c45.statcounter.com/3714133/0/349a001a/1/>" alt="click analytics" ></a></div></noscript>
+<table style="width: 100%">
+<tr>
+<td>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotDazzle.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotDazzle.png" alt="ScreenshotDazzle.png" style="width: 250px" border="0" /></a><br/>
+<center>Dazzle documentation editor</center>
+</td><td>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotHelium.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotHelium.png" alt="ScreenshotHelium.png" style="width: 250px" border="0"  /></a>
+<center>Helium source editor</center>
+</td><td>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotDeclarationForm.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotDeclarationForm.png" alt="ScreenshotDeclarationForm.png" style="width: 250px" border="0" /></a>
+<center>Travel declaration form</center>
+</td>
+</tr><tr><td><br/></td></tr><tr>
+<td>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotTaskList.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotTaskList.png" alt="ScreenshotTaskList.png" style="width: 250px" border="0" /></a>
+<center>Task list</center>
+</td><td>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotSudoku.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotSudoku.png" alt="ScreenshotSudoku.png" style="width: 250px" border="0" /></a>
+<center>Sudoku solver</center>
+</td><td>
+     <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotStyledText.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/ScreenshotStyledText.png" alt="ScreenshotStyledText.png" style="width: 250px" border="0" /></a>
+<center>Styled text editing</center>
+</td>
+</tr>
+</table>
 
 -- Main.MartijnSchrage - 09 Mar 2010
