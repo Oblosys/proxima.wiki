@@ -3,7 +3,7 @@ Proxima 2.0 demo editors
 
 Six experimental Proxima 2.0 editors can be tested. Two of these were developed for the original standalone Proxima (but work just as well on the web-based Proxima 2.0), and the other four are simple editors that highlight certain aspects of Proxima 2.0.
 
-Click on the screenshots to start the actual editors in your browser!
+Click on the screenshots to start the actual editors in your browser. Instructions on how to use the editors can be found in the [Proxima 2.0 User manual](Proxima-2.0-User-Manual).
 
 ### Dazzle documentation editor
 
