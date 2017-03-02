@@ -9,7 +9,7 @@ The editors document type and behavior is defined with the following:
 -   [[Scanner Sheet]]: A set of regular expressions for the tokens in the textual parts of the presentation.
 -   [[Parsing Sheet]]: A module that contains the parsers for each part of the presentation that is presented textually.
 
-For most editors, the computations can be specified in the presentation sheet. However, for more complex editors, two extra sheets can be provided to deal with derived structures and values: the [Evaluation and reduction sheets](Evaluation and reduction sheets).
+For most editors, the computations can be specified in the presentation sheet. However, for more complex editors, two extra sheets can be provided to deal with derived structures and values: the [[Evaluation and reduction sheets]].
 
 The evaluation and reduction sheets are plain Haskell, the presentation sheet is an attribute grammar for the [uuagc](http://hackage.haskell.org/package/uuagc) system, the parser sheet is written with [uulib](http://hackage.haskell.org/package/uulib) parsing combinators, and the scanner uses [Alex](http://hackage.haskell.org/package/alex).
 
