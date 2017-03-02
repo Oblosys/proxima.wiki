@@ -1,6 +1,6 @@
 #### Thesis
 
--   Martijn M. Schrage. *Proxima - A presentation-oriented editor for structured documents.* ([pdf](http://www.oblomov.com/Documents/Thesis.pdf), [bibTex](http://www.oblomov.com/Documents/Thesis.bib)) PhD thesis, Utrecht University, 2004.
+-   Martijn M. Schrage. *Proxima - A presentation-oriented editor for structured documents.* ([pdf](http://www.oblomov.com/images/pdf/Thesis.pdf), [bibTex](http://www.oblomov.com/images/pdf/Thesis.bib)) PhD thesis, Utrecht University, 2004.
 
 #### Papers
 
@@ -14,11 +14,11 @@
 
 <!-- -->
 
--   Martijn M. Schrage, *Beyond ASCII - Parsing programs with graphical presentations* ([ppt](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Publications/SBLP_2008_-_Beyond_ASCII.ppt), [pdf](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Publications/SBLP_2008_-_Beyond_ASCII.pdf)), Brazilian symposium on programming languages ([SBLP 2008](http://www.lia.ufc.br/sblp2008/)). Gallery videos (.avi): [Helium editor](http://www.cs.uu.nl/research/projects/proxima/docs/SBLP_HeliumEditor.avi), [Dazzle documentation editor](http://www.cs.uu.nl/research/projects/proxima/docs/SBLP_DazzleEditor.avi)
+-   Martijn M. Schrage, *Beyond ASCII - Parsing programs with graphical presentations* ([ppt](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Publications/SBLP_2008_-_Beyond_ASCII.ppt), [pdf](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Publications/SBLP_2008_-_Beyond_ASCII.pdf)), Brazilian symposium on programming languages ([SBLP 2008](http://www.lia.ufc.br/sblp2008/)).
 
 <!-- -->
 
--   Martijn M. Schrage, *Proxima 2.0 - WYSIWYG generic editing for the Web* ([ppt](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Publications/ST_-_Proxima_2.0.ppt), [pdf](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Publications/ST_-_Proxima_2.0.pdf)), UU ST colloquium. Gallery videos (.avi): [Helium editor](http://www.cs.uu.nl/research/projects/proxima/docs/SBLP_HeliumEditor.avi), [Dazzle documentation editor](http://www.cs.uu.nl/research/projects/proxima/docs/SBLP_DazzleEditor.avi) (same as SBLP videos)
+-   Martijn M. Schrage, *Proxima 2.0 - WYSIWYG generic editing for the Web* ([ppt](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Publications/ST_-_Proxima_2.0.ppt), [pdf](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Publications/ST_-_Proxima_2.0.pdf)), UU ST colloquium.
 
 <!-- -->
 
