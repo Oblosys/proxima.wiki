@@ -17,6 +17,6 @@ The evaluation and reduction sheets are plain Haskell, the presentation sheet is
 
 A small manual that describes what needs to be done to build an editor with Proxima was written by Joost Verhoog as part of the course Editing Structured Documents and XML: [Proxima Extension Manual](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Building-an-editor/ProximaExtensionManual.pdf)
 
-Other sources of information are the master's thesis of Gerbo Engels ([pdf](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Building-an-editor/Thesis_Gerbo_Engels.pdf)) about building a Haskell editor with Proxima, and a colloquium report by Gideon Smeding ([pdf](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Building-an-editor/Report_Gideon_Smeding.pdf)) that discussed the construction of a slide show editor.
+Other sources of information are the master's thesis of Gerbo Engels ([pdf](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Building-an-editor/Thesis_Gerbo_Engels.pdf)) about building a Haskell editor with Proxima, and a colloquium report by Gideon Smeding ([pdf](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Building-an-editor/Report_Gideon_Smeding.pdf)) that discusses the construction of a slide-show editor.
 
 -- Main.MartijnSchrage - 25 Feb 2010
