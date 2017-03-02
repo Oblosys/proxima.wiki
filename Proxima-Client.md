@@ -25,7 +25,7 @@ Because edit events may occur in quick succession, the client maintains a queue 
 
 ### Font Metrics
 
-For each font in the presentation, the server requires the character height, the baseline and a list of character widths. Unfortunately, JavaScript does not support general font queries. To solve the problem, `initFont=creates an invisible DIV element with id =font` that contains all characters of the font. The height and widths can be measured from this `font` element. (Each character is replicated a 1000 times to increase accuracy.) In order to determine the baseline, a single letter is rendered next to an element with height 0. Because the element is aligned at the baseline of the letter, its relative position (which can be queried) is the value for the baseline.
+For each font in the presentation, the server requires the character height, the baseline and a list of character widths. Unfortunately, JavaScript does not support general font queries. To solve the problem, `initFont` creates an invisible DIV element with `id="font"` that contains all characters of the font. The height and widths can be measured from this `font` element. (Each character is replicated a 1000 times to increase accuracy.) In order to determine the baseline, a single letter is rendered next to an element with height 0. Because the element is aligned at the baseline of the letter, its relative position (which can be queried) is the value for the baseline.
 
 On a font query, the function `queryFont` applies the queried font and style to the `font` element and returns the collected metrics, which are sent to the server by function `updateTree` as a `Metrics` command.
 
@@ -47,7 +47,7 @@ The state transitions are straightforward and can be seen in the code. Drag sess
 
 Network latency may cause a delay between sending the edit event and receiving the update from the server. We tackle this problem by having the client show the predicted effect of an edit operation, until the actual update is obtained from the server.
 
-When a key is entered, = insertCharPredictively= inserts the corresponding character in the HTML rendering tree at the position of the cursor, and the cursor is moved to the right by the width of the character. Furthermore, all right sibling elements in the same row and in parent rows are moved to the right as well, until a parent column is encountered.
+When a key is entered, `insertCharPredictively` inserts the corresponding character in the HTML rendering tree at the position of the cursor, and the cursor is moved to the right by the width of the character. Furthermore, all right sibling elements in the same row and in parent rows are moved to the right as well, until a parent column is encountered.
 
 Because edit operations are queued if the client is already waiting for a response, we need to keep track of two kinds of predictively inserted characters: characters corresponding to the already sent insert operations (`sentPredictiveInserts`), and characters corresponding to the currently queued insert operations (`currentPredictiveInserts`). On arrival of the server response, all predictive inserts are undone with `removeAllPredictiveInserts`, to make it possible to apply the received incremental update on the rendering. Subsequently, the queued inserts are sent to the server, and the corresponding predictive updates are performed on the rendering again (by `reApplySentPredictiveInserts`).
 
