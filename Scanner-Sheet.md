@@ -23,6 +23,7 @@ With this rule, whitespace is kept track of automatically, and when the document
 
 #### Multiple lexers in one scanner sheet
 
-Often, an editor has different lexical structures in one document, for example when shows both a program source and natural text. We can specify different lexers in one scanner sheet using Alex mechanism of *start codes*. By simply placing identifiers between angle brackets in front of a rule, this rule is only used for the lexing.only fires when isways of lexing in one document, different lexers in one scanner. <identifier> . In the presentation sheet, spec which one
-
+Often, an editor has different lexical structures in one document, for example when shows both a program source and natural text. We can specify different lexers in one scanner sheet using Alex mechanism of *start codes*. By simply placing identifiers between angle brackets in front of a rule, this rule is only used for the lexing.
+<!--- only fires when isways of lexing in one document, different lexers in one scanner. <identifier> . In the presentation sheet, spec which one
+--->
 -- Main.MartijnSchrage - 16 Jan 2008
