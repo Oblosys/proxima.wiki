@@ -6,7 +6,7 @@
 
 -   Martijn M. Schrage, S. Doaitse Swierstra. *Beyond ASCII - Parsing programs with graphical presentations.* ([pdf](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Publications/BeyondASCII.pdf))<br> Brazilian symposium on programming languages ([SBLP 2008](http://www.lia.ufc.br/sblp2008/))
 -   Martijn M. Schrage, S. Doaitse Swierstra. *Haskell as an architecture description language.* ([pdf](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Publications/ArchitectureCombinators.pdf))
--   Martijn M. Schrage, Johan Jeuring. *Xprez: a Declarative Presentation Language for XML.* ([pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.80.1531&rep=rep1&type=pdf))
+-   Martijn M. Schrage, Johan Jeuring. *Xprez: a Declarative Presentation Language for XML.* ([pdf](https://github.com/Oblosys/proxima/blob/master/wiki-attachments/Publications/xprez.pdf))
 
 #### Presentations
 
