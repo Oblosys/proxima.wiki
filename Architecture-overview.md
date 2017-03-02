@@ -13,6 +13,6 @@ A data level in Proxima is not simply an intermediate value in the presentation 
 
 After an edit operation on the document, all levels from document to rendering are updated to reflect the update. After an edit operation on the layout level, the modified layout is scanned, parsed and reduced, to obtain the corresponding updated document, from which an updated rendering is computed. Scanning and parsing does not occur after every presentation edit operation. Depending on the editor, it may occur either on a navigation operation, after a certain time interval, or at an explicit request by the user.
 
-A detailed description of the levels and layers of Proxima is provided in Chapter 3 of Martijn Schrage's PhD thesis. An overview of the data type definition and the sheets that must be provided to create an editor is provided in at [[Building an editor]].
+A detailed description of the levels and layers of Proxima is provided in Chapter 3 of Martijn Schrage's [PhD thesis](http://www.oblomov.com/images/pdf/Thesis.pdf). An overview of the data type definition and the sheets that must be provided to create an editor is provided in at [[Building an editor]].
 
 -- Main.MartijnSchrage - 09 Mar 2010
