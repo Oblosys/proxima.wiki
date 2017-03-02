@@ -25,7 +25,7 @@ Below are some screenshots of editors created with Proxima 2.0. Click on the scr
 <tr>
 <td>
      <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotDazzle.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotDazzle.png" alt="ScreenshotDazzle.png" style="width: 250px" border="0" /></a><br/>
-<center>Dazzle documentation editor</center>
+<center>Graph documentation editor</center>
 </td><td>
      <a href="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotHelium.png"><img src="https://github.com/Oblosys/Proxima/blob/master/wiki-attachments/Gallery/ScreenshotHelium.png" alt="ScreenshotHelium.png" style="width: 250px" border="0"  /></a>
 <center>Helium source editor</center>
