@@ -15,6 +15,6 @@ The documentation of the system is split into separate parts for the client, the
 Besides documentation about the system itself, there is documentation for editor designers and for editing users.
 
 -   [Building an editor](Building-an-editor): Describes the various types of stylesheets as well as the steps that must be followed for the creation of an editor instance.
--   [Proxima 2.0 user manual](ProximaUserManual): A manual for using the web-based editors created with Proxima 2.0.
+-   [[Proxima 2.0 user manual]]: A manual for using the web-based editors created with Proxima 2.0.
 
 -- Main.MartijnSchrage - 09 Mar 2010
