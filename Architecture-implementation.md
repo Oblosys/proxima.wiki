@@ -7,7 +7,7 @@ Each level type is defined in a Haskell module:
 |                   |                                                                                                                                                            |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Document          | [`$proxima/src/Evaluation/DocTypes.hs`](https://github.com/Oblosys/proxima-generic/blob/master/src/Evaluation/DocTypes.hs)       |
-| Enriched Document | [`$proxima/src/Evaluation/EvalTypes.hs`](https://github.com/Oblosys/proxima-generic/blob/master/src/Evaluation/EvalTypes.hs)     |
+| Enriched Document | [`$proxima/src/Evaluation/EnrTypes.hs`](https://github.com/Oblosys/proxima-generic/blob/master/src/Evaluation/EnrTypes.hs)     |
 | Presentation      | [`$proxima/src/Presentation/PresTypes.hs`](https://github.com/Oblosys/proxima-generic/blob/master/src/Presentation/PresTypes.hs) |
 | Layout            | [`$proxima/src/Layout/LayTypes.hs`](https://github.com/Oblosys/proxima-generic/blob/master/src/Layout/LayTypes.hs)               |
 | Arrangement       | [`$proxima/src/Arrangement/ArrTypes.hs`](https://github.com/Oblosys/proxima-generic/blob/master/src/Arrangement/ArrTypes.hs)     |
