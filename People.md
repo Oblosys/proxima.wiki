@@ -1,7 +1,7 @@
 -   Dr [Martijn M. Schrage](http://www.oblomov.com) (<martijn@oblomov.com>)
 -   Prof [Lambert Meertens](http://www.cs.uu.nl/staff/lambert.html) (<lambert@kestrel.edu>)
 -   Prof Dr [Doaitse Swierstra](http://www.cs.uu.nl/staff/doaitse.html) (<doaitse@cs.uu.nl>)
--   Prof Dr [Johan Jeuring](http://www.cs.uu.nl/staff/johan.html) (<johan@cs.uu.nl>)
+-   Prof Dr [Johan Jeuring](http://www.cs.uu.nl/staff/johanj.html) (<J.T.Jeuring@uu.nl>)
 -   Gerbo Engels, MSc
 -   Xander van Wiggen
 -   Joost Verhoog, MSc
