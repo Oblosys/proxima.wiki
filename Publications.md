@@ -1,6 +1,6 @@
 #### Thesis
 
--   Martijn M. Schrage. *Proxima - A presentation-oriented editor for structured documents.* ([pdf](http://www.oblomov.com/Documents/Thesis.pdf), [bibTex](http://www.oblomov.com/Documents/Thesis.bib), [abstract + separate chapters](http://igitur-archive.library.uu.nl/dissertations/2004-1115-104001/index.htm)) PhD thesis, Utrecht University, 2004.
+-   Martijn M. Schrage. *Proxima - A presentation-oriented editor for structured documents.* ([pdf](http://www.oblomov.com/Documents/Thesis.pdf), [bibTex](http://www.oblomov.com/Documents/Thesis.bib)) PhD thesis, Utrecht University, 2004.
 
 #### Papers
 
